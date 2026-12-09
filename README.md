@@ -8,7 +8,6 @@ Full stack software engineer from São Mateus, Brazil 🇧🇷. I build products
 - ⚙️ Shipping full stack features with APIs, serverless back-ends and real-time communication
 - 🤖 Bringing AI and LLMs into real-world products
 - 🧪 Caring about testing, CI/CD and keeping things stable in production
-- 🎨 Into typography and Swiss design, which is how [Swiss Poster Generator](https://github.com/Ruan-Azeredo/poster-generetor) happened
 - 🎧☕ Usually coding with music on and a coffee nearby
 
 #### Stack
