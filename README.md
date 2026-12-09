@@ -29,5 +29,4 @@ Full stack software engineer from São Mateus, Brazil 🇧🇷. I build products
 #### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ruan--azeredo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruan-azeredo/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ruanazeredo.vercel.app-111111?style=flat&logo=vercel&logoColor=white)](https://ruanazeredo.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-ruanazeredo%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ruanazeredo@gmail.com)
