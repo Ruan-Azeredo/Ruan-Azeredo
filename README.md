@@ -2,17 +2,18 @@
 
 ### Hi, I'm Ruan 👋
 
-I build product interfaces end to end — from design systems and real-time messaging UIs to the AI agents behind them. Currently a **Full Stack Software Engineer at Talqui**, working remote from São Mateus, Brazil 🇧🇷.
+Full stack software engineer from São Mateus, Brazil 🇧🇷. I build products end to end, from design systems and real-time interfaces to the APIs, cloud infrastructure and AI features behind them.
 
-- 🧩 Built Talqui's **design system** with Vue + Storybook, shipped as npm packages across projects
-- 🤖 Helped design an **AI support agent** that resolves up to **76%** of ~2,000 monthly conversations on its own
-- 💬 Keep a real-time, multi-tenant messaging app fast and stable for **~800 daily users**
+- 🧩 Building scalable front-ends and reusable component libraries
+- ⚙️ Shipping full stack features with APIs, serverless back-ends and real-time communication
+- 🤖 Bringing AI and LLMs into real-world products
+- 🧪 Caring about testing, CI/CD and keeping things stable in production
 - 🎨 Into typography and Swiss design, which is how [Swiss Poster Generator](https://github.com/Ruan-Azeredo/poster-generetor) happened
 - 🎧☕ Usually coding with music on and a coffee nearby
 
 #### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,vue,react,nextjs,nodejs,python,fastapi,laravel,aws,mongodb,postgres,docker&perline=12" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,vue,react,nextjs,tailwind,styledcomponents,vite,nodejs,express,python,fastapi,php,laravel,java,spring,aws,gcp,mongodb,postgres,mysql,redis,firebase,docker,cypress,vitest,jest,git,github,vercel,figma,flutter&perline=12" alt="Tech stack" />
 
 #### Featured project
 
